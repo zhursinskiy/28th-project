@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | [Blogr]</title>
+  <style>
+    body {
+      margin: 0%;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: hsl(13, 100%, 72%);
+      height: 400px;
+      color: white;
+      border-radius: 0 0 0 100px;
+    }
+
+    .head {
+      display: flex;
+      flex-direction: row;
+      padding-left: 85px;
+      padding-top: 30px;
+      gap: 35px;
+    }
+
+    .sign {
+      display: flex;
+      justify-content: end;
+      padding-left: 300px;
+      gap: 20px;
+    }
+
+    .signup {
+      background-color: white;
+      border: none;
+      border-radius: 15px;
+      width: 80px;
+      height: 30px;
+      color: hsl(13, 100%, 72%);
+    }
+
+    .head span {
+      padding-top: 15px;
+    }
+
+    .modern {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 50px;
+    }
+
+    .freeg {
+      background-color: white;
+      border: none;
+      border-radius: 15px;
+      width: 90px;
+      height: 30px;
+      color: hsl(13, 100%, 72%);
+      font-size: 10px;
+    }
+
+    .more {
+      background-color: hsl(13, 100%, 72%);
+      border: 1px solid white;
+      border-radius: 15px;
+      width: 90px;
+      height: 30px;
+      font-size: 10px;
+      color: white;
+
+    }
+
+    .design {
+      display: flex;
+      color: hsl(208, 49%, 24%);
+    }
+
+    .future {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 90px;
+      color: hsl(208, 49%, 24%);
+    }
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      font-size: 13px;
+      margin-left: 60px;
+      margin-top: 30px;
+    }
+
+    .right {
+      background-image: url(images/bg-pattern-circles.svg);
+      width: 200px;
+      height: 200px;
+    }
+
+    .th3 {
+      display: flex;
+      flex-direction: row;
+      margin-top: 200px;
+      background-color: hsl(237, 17%, 21%);
+      height: 300px;
+      color: white;
+      font-size: 14px;
+      opacity: 40px;
+      position: relative;
+      border-radius: 0 100px 0 100px;
+
+    }
+
+    .state {
+      position: absolute;
+      right: 30px;
+      top: 60px;
+    }
+
+    .laptop img {
+      width: 600px;
+      height: 600px;
+      margin-left: -150px;
+    }
+
+    .free {
+      display: flex;
+      flex-direction: row;
+      margin-top: 100px;
+    }
+
+    .open {
+      display: flex;
+      flex-direction: column;
+      font-size: 15px;
+      color: hsl(237, 17%, 21%);
+      margin-top: -500px;
+      margin-left: 450px;
+    }
+
+    .compony {
+      display: flex;
+      flex-direction: row;
+      height: 200px;
+      padding-left: 100px;
+      background-color: hsl(237, 17%, 21%);
+      color: white;
+      margin-top: 150px;
+      gap: 100px;
+      font-size: 14px;
+      border-radius: 0 100px 0 0;
+      padding-top: 20px;
+    }
+
+    .start {
+      display: flex;
+      gap: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+
+    <div class="head">
+      <img src="images/logo.svg" alt="" style="width: 80px; height: 50px; margin-top: 5px;">
+      <span>Product</span>
+      <span>Company</span>
+      <span>Connect</span>
+
+      <div class="sign">
+        <span style="padding-top: 8px;">Login</span>
+        <button class="signup">Sign up</button>
+      </div>
+    </div>
+
+    <div class="modern">
+      <h1>A modern publishing platform</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing</p>
+      <div class="start">
+        <button class="freeg">Start For Free</button>
+        <button class="more">Learn More</button>
+      </div>
+    </div>
+
+  </header>
+  <h2 class="future">Designed for the future</h2>
+
+  <div class="design">
+    <div class="left">
+      <h4>Introducing an extensible editor</h4>
+      <p>
+        Blogr features an exceedingly intuitive interface which lets you focus <br>on one thing: creating content.
+        The editor supports management of <br>multiple blogs and allows easy manipulation of embeds such as images, <br>
+        videos, and Markdown. Extensibility with plugins and themes provide <br>easy ways to add functionality or
+        change the looks of a blog.</p>
+
+      <h4>Robust content management</h4>
+      <p>
+        Flexible content management enables users to easily move through <br>posts. Increase the usability of your blog
+        by adding customized<br> categories, sections, format, or flow. With this functionality, you’re in full control.
+      </p>
+    </div>
+    <div class="right">
+      <img src="images/illustration-editor-mobile.svg" alt="" style="width: 550px;
+      height: 550px; margin-top: -45px;">
+    </div>
+  </div>
+
+  <div class="th3">
+    <div class="phone">
+      <img src="images/illustration-phones.svg" alt=""
+        style="width: 400px; height: 600px; margin-top: -130px; padding-left: 50px; border-radius: 0 0 0 100px;">
+    </div>
+    <div class="state">
+      <h2>State of the Art Infrastructure</h2>
+      <p>
+        With reliability and speed in mind, worldwide data centers provide the<br> backbone for ultra-fast connectivity.
+        This ensures your site will load<br> instantly, no matter where your readers are, keeping your site
+        <br>competitive.
+      </p>
+    </div>
+  </div>
+
+
+  <div class="free">
+    <div class="laptop">
+      <img src="images/illustration-laptop-desktop.svg" alt="">
+    </div>
+
+  </div>
+
+  <div class="open">
+    <h4>Free, open, simple</h4>
+    <p>
+      Blogr is a free and open source application backed by a large<br> community of helpful developers. It supports
+      features such as code <br>syntax highlighting, RSS feeds, social media integration, third-party<br>commenting
+      tools,
+      and works seamlessly with Google Analytics. The <br>architecture is clean and is relatively easy to learn.</p>
+    <h4>Powerful tooling</h4>
+    <p>
+      Batteries included. We built a simple and straightforward CLI tool that<br> makes customization and deployment a
+      breeze, but
+      capable of<br> producing even the most complicated sites.</p>
+  </div>
+
+  <div class="compony">
+    <img src="images/logo.svg" alt="" style="width: 100px; height: 100px;">
+    <div class="pro">
+      <p>Overview</p>
+      <p>Pricing</p>
+      <p>Marketplace</p>
+      <p>Features</p>
+      <p>Integrations</p>
+    </div>
+
+    <div class="com">
+      <p>About</p>
+      <p>Team</p>
+      <p>Blog</p>
+      <p>Careers</p>
+    </div>
+
+    <div class="connect">
+      <p>Contact</p>
+      <p>Newsletter</p>
+      <p>LinkedIn</p>
+    </div>
+
+  </div>
+</body>
+
+</html>
